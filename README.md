@@ -1,6 +1,7 @@
 # 上海图书馆开放数据 MCP
 
 [![smithery badge](https://smithery.ai/badge/haoplaytime/shanghai-library-open-data-mcp)](https://smithery.ai/servers/haoplaytime/shanghai-library-open-data-mcp)
+[![Serverdex listing](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-freyabit-shanghai-library-open-data-mcp)
 
 把上海图书馆开放数据平台的 **99 个 webapi 接口** + 搜韵诗词库（199 万首，免 token）封装成 12 个 MCP 工具，可接入 WorkBuddy、Cursor、Claude Desktop 等任意 MCP 客户端。
 
@@ -121,7 +122,7 @@ uvx shanghai-library-open-data-mcp --transport http --port 8080      # Streamabl
 配置文件：项目根目录 `.cursor/mcp.json` 或全局 `~/.cursor/mcp.json`（同一段 JSON）。
 
 **Claude Desktop / Claude Code**
-- Claude Desktop：把上面的 `mcpServers` 合并进 `%APPDATA%\Claude\claude_desktop_config.json`（Windows）或 `~/Library/Application Support/Claude/claude_desktop_config.json`（macOS）。
+- Claude Desktop：把上面的 `mcpServers` 合并进 `%APPDATA%\\Claude\\claude_desktop_config.json`（Windows）或 `~/Library/Application Support/Claude/claude_desktop_config.json`（macOS）。
 - Claude Code 命令行：`claude mcp add 上海图书馆开放数据 -- uvx shanghai-library-open-data-mcp`
 
 > 说明：12 个工具里 `souyun_poem` / `souyun_rhyme` / `souyun_couplet` / `slc_endpoints` 免 Key 开箱即用，其余 8 个需要 `SLC_API_KEY`。已发布到 PyPI、MCP 官方 Registry（`io.github.FreyaBit/shanghai-library-open-data-mcp`）、Smithery、ModelScope、GitHub，均可一键拉起。
@@ -131,12 +132,6 @@ uvx shanghai-library-open-data-mcp --transport http --port 8080      # Streamabl
 - 上海图书馆开放数据平台要求**每个调用者使用自己的 APIKey**（在平台注册后获取）。
 - 本仓库**不包含任何 Key**，也不记录、不收集你的 Key。
 - Key 读取优先级：**工具参数 `key`** > 环境变量 `SLC_API_KEY`。
-- 调用需要 Key 的工具时，把 Key 放在工具参数里：
-
-```json
-{ "endpoint": "building_list", "params": { "freetext": "武康路" }, "key": "你的上图书APIKey" }
-```
-
 - 免 Key 工具（`souyun_poem` / `souyun_rhyme` / `souyun_couplet` / `slc_endpoints`）开箱即用。
 - ⚠️ 请勿把你的 Key 配置到公开服务的环境变量里（等于公开给所有调用者）。
 
