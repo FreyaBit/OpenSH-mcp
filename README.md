@@ -3,17 +3,21 @@
 [![smithery badge](https://smithery.ai/badge/haoplaytime/shanghai-library-open-data-mcp)](https://smithery.ai/servers/haoplaytime/shanghai-library-open-data-mcp)
 [![Serverdex listing](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-freyabit-shanghai-library-open-data-mcp)
 
-把上海图书馆开放数据平台的 **99 个 webapi 接口** + 搜韵诗词库（199 万首，免 token）封装成 12 个 MCP 工具，可接入 WorkBuddy、Cursor、Claude Desktop 等任意 MCP 客户端。
+OpenSH 把上海图书馆开放数据与搜韵诗词接入模型上下文协议（MCP）。馆藏中的人物、地点和作品各有独立的检索入口。
+
+### 人物与家族
+
+人名库记录人物线索，家谱涉及家族源流，手迹与碑帖则留下文字和书写的实物记录。
+
+### 街道与城市
+
+武康路专题、地名志和舆图从街道、旧地名和历史地图三个角度呈现上海。纪年表与事件资料补充时间背景。
+
+### 文献与艺术
+
+书目、古籍、电影与戏单收录不同形式的作品。诗词部分来自搜韵，按作者、朝代、体裁、韵部和诗句等线索组织。
 
 <!-- mcp-name: io.github.FreyaBit/shanghai-library-open-data-mcp -->
-
-> **这是啥？** 一个把「上海图书馆开放数据」接进 AI 助手的桥。装好之后，你直接在 AI 工具里说"查武康路的历史建筑""找首写月亮的诗"，AI 就会自动去上海图书馆的数据里查，再把结果讲给你听——不用懂接口、不用写代码。
->
-> **你要准备什么？** 两样：① 去上海图书馆开放数据平台免费注册，拿一把"钥匙"（APIKey）；② 按下面的「快速开始」把项目接进你常用的 AI 编辑器（Cursor、Claude Desktop、VS Code、WorkBuddy 等都能用）。
->
-> **为什么安全？** 项目代码里**不含任何钥匙**，钥匙只在你自己的电脑 / 配置里，不会被别人看到。
-
----
 
 ## 数据源与致谢
 
